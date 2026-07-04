@@ -1,0 +1,6 @@
+.card-text {
+    height: 100px; /* Adjust to the height you want */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
